@@ -1,4 +1,4 @@
-# Supplementary materials for analyzing the extended Carpenter model and analysis proof-of-concept greenhouse experiment data
+# Supplementary materials for analyzing the extended Carpenter model and analyze proof-of-concept greenhouse experiment data
 
 ## Manuscript titled "Management history can cause irreversible changes in agroecosystems: insights from an extended Carpenter model" has the details of the model and statistical analysis
 
